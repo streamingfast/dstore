@@ -14,7 +14,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.114.0
 	github.com/aws/smithy-go v1.28.1
 	github.com/googleapis/gax-go/v2 v2.26.2
-	github.com/klauspost/compress v1.20.1
+	github.com/klauspost/compress v1.20.2
 	github.com/streamingfast/logging v1.2.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/zap v1.28.0
